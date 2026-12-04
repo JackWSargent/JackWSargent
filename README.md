@@ -67,5 +67,3 @@ JavaScript, Node.js, PostgreSQL, Firebase, SendGrid, and Bootstrap.
 
 **AWS Cloud Practitioner** — Amazon Web Services · April 2024
 
-**Some College at University of Phoenix**
-
